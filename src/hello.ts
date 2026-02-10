@@ -1,3 +1,1 @@
-export function hello(): string {
-  return 'Hello, Antfarm!';
-}
+export function hello() { return 'Hello, Antfarm!'; }
