@@ -6,3 +6,4 @@ PROGRESS LOG:
 - [x] Implemented build and test scripts
 - [x] Added unit tests for src/hello.ts
 - [x] Implemented Hello World Function (story-implement-hello)
+Step 1: Create hello.ts and index.ts - DONE
