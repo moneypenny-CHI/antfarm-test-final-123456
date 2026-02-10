@@ -1,0 +1,1 @@
+{"name":"antfarm-test","version":"1.0.0","scripts":{"build":"echo building","test":"echo testing"},"description":"","main":"index.js","keywords":[],"author":"","license":"ISC","type":"commonjs","devDependencies":{"@types/node":"^25.2.2","ts-node":"^10.9.2","typescript":"^5.9.3"}}

@@ -1,0 +1,3 @@
+PROGRESS LOG:
+- [x] Initialized TypeScript project infrastructure
+- [x] Created src/hello.ts
